@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="m3_buoi14_thucHanh:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/m3_buoi14_thucHanh_jar</output-path>
+    <root id="archive" name="m3_buoi14_thucHanh.jar">
+      <element id="module-output" name="m3_buoi14_thucHanh" />
+    </root>
+  </artifact>
+</component>
